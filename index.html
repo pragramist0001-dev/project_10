@@ -1,0 +1,1199 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Direct | Life</title>
+
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Overpass:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+        <!-- JQ -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.css">
+
+        <!-- Swiper -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.css">
+
+        <!-- AOS -->
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+        <!-- Style -->
+        <link rel="stylesheet" href="assets/css/main.css">
+    </head>
+    <body>
+        <div class="wrapper">
+            
+            <!-- Hero -->
+            <section class="hero">
+
+                <!-- Header -->
+                <header class="header">
+                    <div class="container">
+                        <div class="row">
+
+                            <!-- Sidebar menyu -->
+                            <div class="sidebar" id="sidebar">
+
+                                <button class="sidebar__close" id="sidebarClose">×</button>
+
+                                <ul class="sidebar__nav">
+                                    <li>
+                                        <a href="services.html">Номера А1</a>
+                                    </li>
+                                    <li>
+                                        <a href="apartments.html">Апартаменты</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Спецпредложения и акции</a>
+                                    </li>
+                                    <li>
+                                        <a href="экскурсии.html">Эксурсии</a>
+                                    </li>
+                                    <li>
+                                        <a href="services.html">Услуги А1</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Сертификат</a>
+                                    </li>
+                                    <li>
+                                        <a href="foto.html">Фотографии</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Визовая поддержка</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">К2 Отель</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact.html">Контакты</a>
+                                    </li>
+                                </ul>
+                                <div class="sidebar__socials">
+                                    <a href="#">
+                                        <img src="assets/images/footer_bottom_1.png" alt="Telegram">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/images/footer_bottom_2.png" alt="WhatsApp">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/images/footer_bottom_3.png" alt="YouTube">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/images/footer_bottom_4.png" alt="Instagram">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/images/footer_bottom_5.png" alt="Facebook">
+                                    </a>
+                                    <a href="#">
+                                        <img src="assets/images/footer_bottom_6.png" alt="VK">
+                                    </a>
+
+                                    
+                                </div>
+                            </div>
+
+
+                            <!-- Heder navigation -->
+                            <nav class="header__navigation">
+                                <a href="#" class="header__navigation--menu_toggle">
+                                    <span></span>
+                                    <span></span>
+                                    <span></span>
+                                </a>
+                                <ul class="header__navigation--nav">
+                                    <li>
+                                        <a href="services.html">A1 Номера</a>
+                                    </li>
+                                    <li>
+                                        <a href="apartments.html">Апартаменты</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">K2 Отель</a>
+                                    </li>
+                                </ul>
+                            </nav>
+
+                            <!-- Header logo -->
+                             <a href="index.html" class="header__logo">
+                                <img src="assets/images/header__logo.png" alt="assets/images/header__logo.png">
+                             </a>
+
+                            <!-- Header action -->
+                            <div class="header__action">
+                                <div class="header__action--contacts">
+                                    <a href="tel:+79523870037">+7 (952) 387 - 00 - 37</a>
+                                    <a href="https://web.telegram.org/a/" target="_blank">
+                                        <img src="assets/images/header_telegram.svg" alt="assets/images/header_telegram.svg">
+                                    </a>
+                                    <a href="https://web.whatsapp.com/" target="_blank">
+                                        <img src="assets/images/header_watsap.svg" alt="assets/images/header_watsap.svg">
+                                    </a>
+                                </div>
+
+
+                                <a href="#" class="header__action--book button button__purple">Бронировать</a>
+
+                                <select class="header__action--lengs">
+                                    <option>Ru</option>
+                                    <option>En</option>
+                                    <option>Uz</option>
+                                </select>
+                                <div class="calendar-icon">
+                                    <img src="assets/images/header_icon.png" alt="header_icon.png">
+                                </div>
+                            </div>  
+                        </div>    
+                    </div>
+                </header>
+
+                <div class="overlay" id="overlay"></div>
+
+                <div class="container" style="padding-top: 170px;">
+                    <div class="hero__about">
+                        <div class="hero__about--logo">
+                            <a href="#">
+                                <img src="assets/images/hero_logo.png" alt="hero_logo.png">
+                            </a>
+                        </div>
+                        <div class="hero__about--title">
+                            Ваше комфортное размещение <br>
+                            в самом центре <br>
+                            Санкт-Петербурга
+                        </div>
+                    </div>
+
+                    <div class="booking-panel">
+                        <div class="book_field_top">
+                            <div class="booking-field">
+                            <label for="1">Тип жилья</label>
+                            <select id="1">
+                                <option>Апарт A1</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="book_field_med">
+                        <div class="booking-field">
+                            <label for="2">Заезд</label>
+                            <input type="date" value="2024-03-13" id="2">
+                        </div>
+                        <div class="booking-field">
+                            <label for="3">Выезд</label>
+                            <input type="date" value="2024-03-22" id="3">
+                        </div>
+                    </div>
+                    <div class="book_filed_bottom">
+                        <div class="booking-field">
+                            <label for="4">Гости</label>
+                            <select id="4">
+                                <option>2 взрослых, 1 ребенок</option>
+                            </select>
+                        </div>
+                        <div class="booking-field">
+                            <label for="5">Промокод</label>
+                            <input type="text" placeholder="Введите код" id="5">
+                        </div>
+                    </div>
+                    
+                    <button class="booking-btn">Бронировать</button>
+                </div>
+    
+
+                </div>
+            </section>
+
+            <!-- Rooms Slider -->
+            <section class="rooms_slider">
+                <div class="container">
+                    <div class="section_title">НОМЕРА А1</div>
+                    <div class="section_discription">
+                        А1 номера расположены в доме, построенном <span>в конце XIX века в стиле Эклектика,</span> и является <br> отражением архитектуры трёх веков. Сдержанный стиль внешне, современная классика внутри.<br> 
+                        По адресу: Кирпичный переулок, д. 3
+                    </div>
+
+
+                    <div class="row">
+
+                        <!-- Rooms Item -->
+                        <div class="rooms_slider__rooms-item" data-aos="fade-up">
+                            <a href="assets/images/rooms_1.jpg">
+                                <img src="assets/images/rooms_1.jpg" alt="rooms_1.jpg">
+                                <span class="rooms_slider__rooms-text">
+                                    <span class="rooms_slider__rooms-name">центр Петербурга</span>
+                                    <ul class="rooms_slider__rooms-discription">
+                                        <li>1 минута пешком от метро <br> Адмиралтейская, </li>
+                                        <li>5 минут пешком до Дворцовой <br> площади,</li>
+                                        <li>5 минут пешком до Исаакиевского <br> собора</li>
+                                    </ul>
+                                </span>
+                            </a>
+                        </div>
+
+                        <!-- Rooms Item -->
+                        <div class="rooms_slider__rooms-item" data-aos="fade-up">
+                            <a href="assets/images/rooms_2.jpg">
+                                <img src="assets/images/rooms_2.jpg" alt="rooms_2.jpg">
+                                <span class="rooms_slider__rooms-text">
+                                    <span class="rooms_slider__rooms-name">Комфорт в номере </span>
+                                    <ul class="rooms_slider__rooms-discription">
+                                        <li>1 минута пешком от метро <br> Адмиралтейская, </li>
+                                        <li>5 минут пешком до Дворцовой <br> площади,</li>
+                                        <li>5 минут пешком до Исаакиевского <br> собора</li>
+                                    </ul>
+                                </span>
+                            </a>
+                            <a href="assets/images/rooms_3.svg" data-aos="fade-up">
+                                <img src="assets/images/rooms_3.svg" alt="rooms_3.svg">
+                                <span class="rooms_slider__rooms-text">
+                                    <span class="rooms_slider__rooms-name">Смотровая площадка </span>
+                                    <ul class="rooms_slider__rooms-discription">
+                                        <li>1 минута пешком от метро <br> Адмиралтейская, </li>
+                                        <li>5 минут пешком до Дворцовой <br> площади,</li>
+                                        <li>5 минут пешком до Исаакиевского <br> собора</li>
+                                    </ul>
+                                </span>
+                            </a>
+                        </div>
+
+                        <!-- Rooms Item -->
+                        <div class="rooms_slider__rooms-item" data-aos="fade-up">
+                            <a href="assets/images/rooms_4.svg">
+                                <img src="assets/images/rooms_4.svg" alt="rooms_4.svg">
+                                <span class="rooms_slider__rooms-text">
+                                    <span class="rooms_slider__rooms-name">завтрак — шведский стол</span>
+                                    <ul class="rooms_slider__rooms-discription">
+                                        <li>1 минута пешком от метро <br> Адмиралтейская, </li>
+                                        <li>5 минут пешком до Дворцовой <br> площади,</li>
+                                        <li>5 минут пешком до Исаакиевского <br> собора</li>
+                                    </ul>
+                                </span>
+                            </a>
+                            <a href="assets/images/rooms_5.svg" data-aos="fade-up">
+                                <img src="assets/images/rooms_5.svg" alt="rooms_5.svg">
+                                <span class="rooms_slider__rooms-text">
+                                    <span class="rooms_slider__rooms-name">Ни дня без спорта</span>
+                                    <ul class="rooms_slider__rooms-discription">
+                                        <li>1 минута пешком от метро <br> Адмиралтейская, </li>
+                                        <li>5 минут пешком до Дворцовой <br> площади,</li>
+                                        <li>5 минут пешком до Исаакиевского <br> собора</li>
+                                    </ul>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="more__rooms">
+                        <a href="#" class="button button__white button_md">Узнать подробнее</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Simple Rooms -->
+            <section class="simple_rooms">
+                <div class="container">
+                    <div class="section_title no_border">Номера</div>
+                
+                    
+                    <div class="swiper rooms__swiper">
+                        <div class="swiper-wrapper">
+
+                            <!-- Room Item -->
+                            <div class="swiper-slide" data-aos="fade-right">
+                                <div class="simple_rooms__room__item">
+                                    <span class="simple_rooms__room__item-surface">
+                                        S 12 кв.м
+                                    </span>
+
+                                 
+                                    <a href="#" class="simple_rooms__room__item-imge swiper">
+                                        <div class="swiper-wrapper">
+
+                                            <!-- Room Gallery  item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_2.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_3.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-pagination"></div>
+                                    </a>
+
+                                    
+                                    <a href="#" class="simple_rooms__room__item-title">
+                                        стандарт вид на крыши dbl/twn
+                                    </a>
+                                    <div class="simple_rooms__room__item-guests">
+                                        <img src="assets/images/guests_img.svg" alt="assets/images/guests_img.svg">
+                                        2 гостя
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Room Item -->
+                            <div class="swiper-slide">
+                                <div class="simple_rooms__room__item">
+                                    <span class="simple_rooms__room__item-surface">
+                                        S 12 кв.м
+                                    </span>
+
+                                 
+                                    <a href="#" class="simple_rooms__room__item-imge swiper">
+                                        <div class="swiper-wrapper">
+
+                                            <!-- Room Gallery  item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_2.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_3.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-pagination"></div>
+                                    </a>
+
+                                    
+                                    <a href="#" class="simple_rooms__room__item-title">
+                                        стандарт вид на крыши dbl/twn
+                                    </a>
+                                    <div class="simple_rooms__room__item-guests">
+                                        <img src="assets/images/guests_img.svg" alt="assets/images/guests_img.svg">
+                                        2 гостя
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Room Item -->
+                            <div class="swiper-slide" data-aos="fade-down">
+                                <div class="simple_rooms__room__item" data-aos="fade-left">
+                                    <span class="simple_rooms__room__item-surface">
+                                        S 12 кв.м
+                                    </span>
+
+                                 
+                                    <a href="#" class="simple_rooms__room__item-imge swiper">
+                                        <div class="swiper-wrapper">
+
+                                            <!-- Room Gallery  item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_3.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_2.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_2.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-pagination"></div>
+                                    </a>
+
+                                    
+                                    <a href="#" class="simple_rooms__room__item-title">
+                                        стандарт вид на крыши dbl/twn
+                                    </a>
+                                    <div class="simple_rooms__room__item-guests">
+                                        <img src="assets/images/guests_img.svg" alt="assets/images/guests_img.svg">
+                                        2 гостя
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Room Item -->
+                            <div class="swiper-slide">
+                                <div class="simple_rooms__room__item">
+                                    <span class="simple_rooms__room__item-surface">
+                                        S 12 кв.м
+                                    </span>
+
+                                 
+                                    <a href="#" class="simple_rooms__room__item-imge swiper">
+                                        <div class="swiper-wrapper">
+
+                                            <!-- Room Gallery  item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_2.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_3.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-pagination"></div>
+                                    </a>
+
+                                    
+                                    <a href="#" class="simple_rooms__room__item-title">
+                                        стандарт вид на крыши dbl/twn
+                                    </a>
+                                    <div class="simple_rooms__room__item-guests">
+                                        <img src="assets/images/guests_img.svg" alt="assets/images/guests_img.svg">
+                                        2 гостя
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Room Item -->
+                            <div class="swiper-slide">
+                                <div class="simple_rooms__room__item">
+                                    <span class="simple_rooms__room__item-surface">
+                                        S 12 кв.м
+                                    </span>
+
+                                 
+                                    <a href="#" class="simple_rooms__room__item-imge swiper">
+                                        <div class="swiper-wrapper">
+
+                                            <!-- Room Gallery  item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+
+                                            <!-- Room Gallery item -->
+                                            <div class="swiper-slide">
+                                                <img src="assets/images/simple_rooms_1.jpg" alt="assets/images/simple_rooms_1.jpg">
+                                            </div>
+                                        </div>
+
+                                        <div class="gallery-pagination"></div>
+                                    </a>
+
+                                    
+                                    <a href="#" class="simple_rooms__room__item-title">
+                                        стандарт вид на крыши dbl/twn
+                                    </a>
+                                    <div class="simple_rooms__room__item-guests">
+                                        <img src="assets/images/guests_img.svg" alt="assets/images/guests_img.svg">
+                                        2 гостя
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="rooms-navigation">
+                        <div class="rooms-button-prev">
+                            <span class="left">
+                                <img src="assets/images/left.png" alt="assets/images/left.png">
+                            </span>
+                        </div>
+                        <div class="rooms-button-next">
+                            <span class="right">
+                                <img src="assets/images/right.png" alt="assets/images/right.png">
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="more__rooms">
+                        <a href="#" class="button button__white button_md">Смотреть все номера</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Aparts -->
+            <section class="aparts">
+                <div class="container">
+                    <div class="section_title">апартаменты</div>
+                    <div class="section_discription">
+                        Уютные апартаменты в центре Петербурга, находятся <span>в том же здание, что и А1,</span> либо в шаговой <br>доступности. Гости апартаментов также могут пользоваться привилегиями гостей А1 Номеров.
+                    </div>
+
+                    <!-- apart_item -->
+                    <div class="aparts__item">
+                        <div class="aparts__item__left">
+                            <div class="aparts__item__left--name"> 
+                                <a href="#">Изысканные апартаменты  с кондиционером</a>
+                            </div>
+                            <div class="aparts__item__left--text">42 кв. м <br> Кирпичный переулок 3</div>
+                            <div class="aparts__item__left--guests">
+                                <img src="assets/images/aparts_guest.png" alt="Mehmonlar soni ikonasi">
+                                <span>2 + 2 гостей</span>
+                            </div>
+                        </div>
+                        <div class="aparts__item__right">
+                            <div class="swiper aparts_swiper_1"> 
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts 1">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_2.png" alt="Aparts 2">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                       <a href="#">
+                                         <img src="assets/images/aparts_3.png" alt="Aparts 3">
+                                       </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts 4">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts 4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination aparts-pagination-1"></div>        
+                            </div>  
+                        </div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+
+                    <!-- apart_item -->
+                    <div class="aparts__item">
+                        <div class="aparts__item__right">
+                            <div class="swiper aparts_swiper_2"> 
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_2.png" alt="Aparts Item 2 - 1">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_3.png" alt="Aparts Item 2 - 2">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_2.png" alt="Aparts Item 2 - 3">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts Item 2 - 3">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts 4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination aparts-pagination-2"></div>
+                            </div>
+                        </div>
+                        <div class="swiper-button-next" style="right: -730px; bottom: 200px;"></div>
+                        
+                        <div class="aparts__item__left">
+                            <div class="aparts__item__left--name"> 
+                                <a href="#">Апартаменты у дворцовой с камином</a>
+                            </div>
+                            <div class="aparts__item__left--text">75 кв.м <br> Кирпичный переулок 3</div>
+                            <div class="aparts__item__left--guests">
+                                <img src="assets/images/aparts_guest.png" alt="Mehmonlar soni ikonasi">
+                                <span>2 + 4 гостей</span>
+                            </div>
+                        </div>  
+                    </div> 
+
+                    <div class="aparts__item">
+                        <div class="aparts__item__left">
+                            <div class="aparts__item__left--name"> 
+                                <a href="#">4-х комнатные апартаменты</a>
+                            </div>
+                            <div class="aparts__item__left--text">80 кв. м <br> Кирпичный переулок 3</div>
+                            <div class="aparts__item__left--guests">
+                                <img src="assets/images/aparts_guest.png" alt="Mehmonlar soni ikonasi">
+                                <span>8 + 4 гостей</span>
+                            </div>
+
+                            <div class="swiper-button-next"></div>
+                        </div>
+
+                        <!-- apart_item -->
+                        <div class="aparts__item__right">
+                            <div class="swiper aparts_swiper_3"> 
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_3.png" alt="Aparts Item 3 - 1">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts Item 3 - 2">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_2.png" alt="Aparts Item 3 - 3">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts Item 3 - 3">
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="#">
+                                            <img src="assets/images/aparts_1.png" alt="Aparts 4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="swiper-pagination aparts-pagination-3"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="aparts__btn">Смотреть все апартаменты</a>
+                </div>
+            </section>
+
+            <div class="container">
+                <div class="section_title no_border">ЧТО ГОВОРЯТ ГОСТИ?</div>
+            </div>
+            <!-- Feedbacks -->
+            <section class="feedbacks">
+                <div class="container">
+                    
+                    <div class="big_card">
+                        <!-- Card 1 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">
+                                Очень хороший апарт, в своём ценовом сигменте. Номера маленькие, аккуратные и чистые. В наличии, 6 подушек, открытое хранение вещей, большая кровать с хорошим матрасом. По слышимости — соседей не слышала, когда ходят по корридору слышно, как и в других отелях. Если вы приехали гулять по Питеру, а не сидеть в номере, то это идеальное место.
+                            </p>
+                            <div class="author">
+                                <span>Елена</span>
+                                <a href="#">на Ostrovok.ru</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Все достопримечательности в шаговой доступности и своя смотровая площадка. Завтраки вполне хорошие (каша, салаты, фрукты, сыры, колбасы, соусы, овощи, сосиски, блинчики, творог и т.д.) что покушать найдёт каждый. Нет правда чайника в номере, но на 2м этаже куллер, кофемашина, чай.</p>
+                            <div class="author">
+                                <span>Никита</span>
+                                <a href="#">на Yandex</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Номер тихий, чистый и комфортный, укомплектован всем необходимым. Вид из окна — дворик, мне понравилось. Завтрак хороший, кофе, чай в свободном доступе 24/7. Персонал готов выполнить любое пожелание, экскурсии забронировать, поздний выезд организовать!</p>
+                            <div class="author">
+                                <span>Елена</span>
+                                <a href="#">на Yandex</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="big_card">
+                        <!-- Card 4 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Хороший отель с исключительно удачным расположением — вы всегда в центре маршрутов и событий. Приветливый персонал, чистые номера, вкусные завтраки — без излишеств, но всё есть. Приятная лотерея на выезде — мы выиграли халат)))</p>
+                            <div class="author">
+                                <span>Ольга</span>
+                                <a href="#">на Yandex</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Отель нам очень понравился! Даже то, что сам номер маленький, совершенно ничего не портило. Были две отдельные кровати, как мы и просили. В номере есть всё — халаты, тапочки, банные и зубные наборы, фен, салфетки для обуви, вода. На этаже — утюг с гладильной доской. Местоположение отеля — идеальное. Завтраки — шикарные. Персонал очень приветливый и отдельное спасибо, что пошли навстречу и заселили чуть раньше. Ещё большой плюс, что есть камера хранения и после выезда можно оставить сумки в отеле) В общем, мы остались очень довольны.</p>
+                            <div class="author">
+                                <span>Александра</span>
+                                <a href="#">на Ostrovok.ru</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Расположение отеля очень радует в шагой доступности Невский проспект, Эрмитаж, Спас на Крови и д р. Приятные девушки на ресепшене ответят на любой вопрос и максимально помогут в любом вопросе. Тишина, чистота номеров, комфортная уборка перед выходом повесили табличку с уборкой через пару часов все чисто и пополнено. <br>
+                            С удовольствием вернёмся ещё раз</p>
+                            <div class="author">
+                                <span>Алина</span>
+                                <a href="#">на TripAdvisor</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="big_card">
+                        <!-- Card 7 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Скромный,но ЧИСТЫЙ номер в великолепнейшем месторосположении метро Адмиралтейская. В дни ”кови-каникул» так назовём их родителям и детям возмещали деньги за билеты в музеи, потрясающе кормили завтраками, есть фитнес зал, есть настольные игры, негде присесть на улице,ведь все закрыто, а в отеле уютная зона для принятие пищи, игр и общения, смотровая в отеле. Я благодарю весь персонал за внимательность к нашей семье.</p>
+                            <div class="author">
+                                <span>Ирина</span>
+                                <a href="#">на TripAdvisor</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Уютный отель в центре города. Сытный завтрак, круглосуточные напитки в холле. На выходе машинка для чистки обуви</p>
+                            <div class="author">
+                                <span>Александр</span>
+                                <a href="#">на Yandex</a>
+                            </div>
+                        </div>
+
+                        <!-- Card 9 -->
+                        <div class="card" data-aos="fade-down">
+                            <div class="stars">
+                                <span class="star" data-value="1">★</span>
+                                <span class="star" data-value="2">★</span>
+                                <span class="star" data-value="3">★</span>
+                                <span class="star" data-value="4">★</span>
+                                <span class="star" data-value="5">★</span>
+                            </div>
+                            <p class="text">Гостиница неплохая, подают вкусные завтраки. Меню очень разнообразное. Была и овсянка на молоке, и омлет, и варенные яйца. Также был сыр и ветчина, вкусные фрукты. Но больше всего с утра порадовал вкусное кофе. Занимался в фитнес-зале, оборудован на высшем уровне.</p>
+                            <div class="author">
+                                <span>Игнат</span>
+                                <a href="#">на 101Hotels.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Birthday slider -->
+             <section class="birthday-slider">
+                <div class="birthday-slider__container">
+                    <div class="birthday-slider__slides-wrapper">
+                        <div class="birthday-slider__content birthday-slider__slide">
+                            <div class="birthday-slider__image-wrapper">
+                                <img src="assets/images/birthday_1.png" alt="assets/images/birthday_1.png" class="birthday-slider__image">
+                            </div>
+                            <div class="birthday-slider__text-content">
+                                <h2 class="birthday-slider__title">ДЕНЬ РОЖДЕНИЯ В А1</h2>
+                                <p class="birthday-slider__description">
+                                    День рождения - самый радостный и долгожданный праздник! Празднуйте День рождения с нами, и мы поможем сделать его незабываемым!
+                                </p>
+                                <p class="birthday-slider__discount">
+                                    Скидка до 40 процентов.
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="birthday-slider__content birthday-slider__slide">
+                            <div class="birthday-slider__image-wrapper">
+                                <img src="assets/images/aparts_1.png" alt="Delicious Pastry" class="birthday-slider__image">
+                            </div>
+                            <div class="birthday-slider__text-content">
+                                <h2 class="birthday-slider__title">АКЦИЯ НА ВСЕ ДЕСЕРТЫ!</h2>
+                                <p class="birthday-slider__description">
+                                    Закажите любой десерт из нашего меню и получите 15% скидку на весь заказ.
+                                </p>
+                                <p class="birthday-slider__discount">
+                                    Действует до конца месяца!
+                                </p>
+                            </div>
+                        </div>
+                        
+
+                        <div class="birthday-slider__content birthday-slider__slide">
+                            <div class="birthday-slider__image-wrapper">
+                                <img src="assets/images/aparts_2.png" alt="Delicious Pastry" class="birthday-slider__image">
+                            </div>
+                            <div class="birthday-slider__text-content">
+                                <h2 class="birthday-slider__title">АКЦИЯ НА ВСЕ ДЕСЕРТЫ!</h2>
+                                <p class="birthday-slider__description">
+                                    Закажите любой десерт из нашего меню и получите 15% скидку на весь заказ.
+                                </p>
+                                <p class="birthday-slider__discount">
+                                    Действует до конца месяца!
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="birthday-slider__navigation">
+                            <a href="#" class="birthday-slider__arrow birthday-slider__arrow--next">
+                                <img src="assets/images/right.png" alt="assets/images/right.png">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <div class="birthday-slider__external-navigation" style="display: flex; align-items: center; justify-content: center; gap: 0 16px; margin-top: 55px;">
+
+                <button class="birthday-slider__arrow birthday-slider__arrow--prev">
+                    <img src="assets/images/left.png" alt="assets/images/left.png">
+                </button>
+                <button class="birthday-slider__arrow birthday-slider__arrow--next">
+                    <img src="assets/images/right.png" alt="assets/images/right.png">
+                </button>
+            </div>
+                
+
+            <!-- Map -->
+            <section class="map">
+                <div class="container">
+                    <div class="section_title">МЫ НА КАРТЕ</div>
+                    <div id="map"></div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="footer">
+                <div class="container">
+                    <div class="row">
+                        <form class="footer__footer_left call_back_form">
+                            <div class="form_title">
+                                <label for="ism">СВЯЗАТЬСЯ С НАМИ</label>
+                            </div>
+
+                            <div class="footer_text">Присылайте нам любые Ваши вопросы. Мы рады ответить на них!    
+                            </div>
+
+                            <div class="alert alert-success hidden"></div>
+
+                            <div class="input_item">
+                                <input id="ism" type="text" name="name" placeholder="Имя*" required>
+                            </div>
+
+                            <div class="input_item">
+                                <input type="tel" name="phone" placeholder="Телефон" required>
+                            </div>
+
+                            <span class="or">
+                                <label for="или*">или*</label>
+                            </span>
+
+                            <div class="input_item">
+                                <input type="email" id="или*" name="email" placeholder="Почта" required>
+                            </div>
+
+                            <div class="input_item">
+                                <textarea name="message" placeholder="Ваше письмо"></textarea>
+                            </div>
+
+                            <div class="captcha">
+                                <img src="assets/images/capcha.png" alt="capcha.png">
+                            </div>
+
+                            <div class="agreement">Вы даете согласие на обработку персональных данных</div>
+
+                            <button class="button button__white" title="Telegram va Email ga intigratsiya qilingan !">Отправить</button>
+                        </form>
+
+                        <div class="footer__footer_right">
+                            <div class="footer_top">
+                                <div class="footer_logo">
+                                    <a href="#">
+                                        <img src="assets/images/footer_logo.png" alt="footer.png">
+                                    </a>
+                                </div>
+                                <ul class="footer_info">
+                                    <li>© Direct Life 2024</li>
+                                    <li>ООО «ТЮЗ»</li>
+                                    <li>ИНН 7840091983</li>
+                                </ul>
+                            </div>
+
+                            <div class="footer_midle">
+                                <div class="footer_anonis">
+                                <ul class="footer_left">
+                                    <li>
+                                        <a href="#">А1 Номера</a>
+                                    </li>
+                                    <li>
+                                        <a href="apartments.html">Апартаменты</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">К2 Отель</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Спецпредложения <br> и акции</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Экскурсии</a>
+                                    </li>
+                                </ul>
+
+                                <ul class="footer_left">
+                                    <li>
+                                        <a href="#">Услуги А1</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Сертификат</a>
+                                    </li>
+                                    <li>
+                                        <a href="foto.html">Фотографии</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Визовая поддержка</a>
+                                    </li>
+                                    <li>
+                                        <a href="contact.html">Контакты</a>
+                                    </li>
+                                </ul>
+                                </div>
+                               
+                                <div class="footer_contact">
+                                    <ul class="footer_right">
+                                        <li>Контакты</li>
+                                        <li>
+                                            <a href="tel:88003508373">+8 (800) 350 - 83 - 73</a>
+                                        </li>
+                                        <li>
+                                            <a href="tel:+79523870037">+7 (952) 387 - 00 - 37</a>
+                                        </li>
+                                        <span>call-центр работает круглосуточно</span>
+
+                                        <li>
+                                            <a href="melto:a1@direct-hotels.ru">a1@direct-hotels.ru</a>
+                                        </li>
+                                        <span>Скопировать · Написать</span>
+
+                                        <img src="assets/images/footer_line_1.png" alt="footer_line_1.png">
+                                        <li>
+                                            <a href="#">Санкт-Петербург,Кирпичный переулок, дом 3</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="footer_bottom">
+                                <ul class="footer_images">
+                                    <a href="https://web.telegram.org/a/" target="_blank">
+                                        <img src="assets/images/footer_bottom_1.png" alt="footer_bottom_1.png">
+                                    </a>
+                                    <a href="https://www.whatsapp.com/" target="_blank">
+                                        <img src="assets/images/footer_bottom_2.png" alt="footer_bottom_2.png">
+                                    </a>
+                                    <a href="https://www.youtube.com/" target="_blank">
+                                        <img src="assets/images/footer_bottom_3.png" alt="footer_bottom_3.png">
+                                    </a>
+                                    <a href="https://dzen.ru/?utm_referrer=www.google.com" target="_blank">
+                                        <img src="assets/images/footer_bottom_4.png" alt="footer_bottom_4.png">
+                                    </a>
+                                    <a href="https://vk.com/" target="_blank">
+                                        <img src="assets/images/footer_bottom_5.png" alt="footer_bottom_5.png">
+                                    </a>
+                                    <a href="https://ok.ru/" target="_blank">
+                                        <img src="assets/images/footer_bottom_6.png" alt="footer_bottom_6.png">
+                                    </a>
+                                </ul>
+
+                                <ul class="footer_text">
+                                    <li>
+                                        <a href="#">Сделано в LENSITE</a>
+                                    </li>
+                                    <img src="assets/images/footer_line_2.png" alt="footer_line_2.png">
+
+                                    <li>
+                                        <a href="#">Пользовательское соглашение</a>
+                                    </li>
+                                    <li>
+                                        <a href="#">Документация</a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+
+        </div>
+
+        
+        <!-- Modal va overlay -->
+        <div class="modal-overlay" id="modalOverlay"></div>
+
+        <div class="modal" id="modal">
+            <div class="modal__content">
+                <button class="modal__close" id="modalClose">&times;</button>
+                <h3>Какие удобства и услуги есть в номере</h3>
+                <div class="modal_blog">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <mask id="mask0_628_10377" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="40">
+                            <rect width="40" height="40" fill="#D9D9D9"/>
+                        </mask>
+                        <g mask="url(#mask0_628_10377)">
+                            <path d="M8.44049 27.8371H10.5067V25.211H29.4939V27.8371H31.5601V21.3328C31.5601 20.8656 31.4105 20.3725 31.1114 19.8536C30.8122 19.3348 30.4248 18.9257 29.949 18.6264V15.7816C29.949 14.9582 29.6893 14.287 29.1701 13.7677C28.6509 13.2485 27.9796 12.9889 27.1562 12.9889H21.9042C21.4704 12.9889 21.0934 13.0642 20.7732 13.2149C20.4531 13.3655 20.1898 13.5772 19.9832 13.85C19.7766 13.5772 19.5115 13.3655 19.1878 13.2149C18.8641 13.0642 18.4853 12.9889 18.0516 12.9889H12.8443C12.021 12.9889 11.3497 13.2485 10.8305 13.7677C10.3112 14.287 10.0516 14.9582 10.0516 15.7816V18.6264C9.57581 18.9257 9.18834 19.3348 8.8892 19.8536C8.59006 20.3725 8.44049 20.8656 8.44049 21.3328V27.8371ZM10.5067 23.4269V21.726C10.5067 21.231 10.6607 20.8295 10.9688 20.5214C11.2768 20.2133 11.6742 20.0593 12.1609 20.0593H27.8396C28.3264 20.0593 28.7238 20.2133 29.0318 20.5214C29.3398 20.8295 29.4939 21.231 29.4939 21.726V23.4269H10.5067ZM11.8357 18.2752V15.2859C11.8357 15.1434 11.8856 15.0223 11.9853 14.9226C12.085 14.8229 12.2061 14.773 12.3486 14.773H18.6007C18.7431 14.773 18.8642 14.8229 18.964 14.9226C19.0637 15.0223 19.1135 15.1434 19.1135 15.2859V18.2752H11.8357ZM20.8977 18.2752V15.2859C20.8977 15.1434 20.9458 15.0223 21.042 14.9226C21.1381 14.8229 21.261 14.773 21.4106 14.773H27.652C27.7944 14.773 27.9155 14.8229 28.0152 14.9226C28.115 15.0223 28.1648 15.1434 28.1648 15.2859V18.2752H20.8977ZM6.77383 35.8306C6.05749 35.8306 5.44394 35.5753 4.93316 35.0645C4.42238 34.5537 4.16699 33.9401 4.16699 33.2238V6.7709C4.16699 6.05456 4.42238 5.44101 4.93316 4.93023C5.44394 4.41945 6.05749 4.16406 6.77383 4.16406H33.2267C33.9431 4.16406 34.5566 4.41945 35.0674 4.93023C35.5782 5.44101 35.8336 6.05456 35.8336 6.7709V33.2238C35.8336 33.9401 35.5782 34.5537 35.0674 35.0645C34.5566 35.5753 33.9431 35.8306 33.2267 35.8306H6.77383ZM6.77383 33.7367H33.2267C33.355 33.7367 33.4725 33.6833 33.5793 33.5764C33.6862 33.4696 33.7396 33.352 33.7396 33.2238V6.7709C33.7396 6.64267 33.6862 6.52515 33.5793 6.41831C33.4725 6.31145 33.355 6.25802 33.2267 6.25802H6.77383C6.6456 6.25802 6.52808 6.31145 6.42124 6.41831C6.31438 6.52515 6.26095 6.64267 6.26095 6.7709V33.2238C6.26095 33.352 6.31438 33.4696 6.42124 33.5764C6.52808 33.6833 6.6456 33.7367 6.77383 33.7367Z" fill="#1C1B1A"/>
+                        </g>
+                    </svg>
+                    <a href="#" class="modal_name">Оснащение номера</a>
+                </div>
+
+                <ul>
+                    <li>
+                        <a href="$">Зона прихожей с полками и вешалками для одежды</a>
+                    </li>
+                    <li>
+                        <a href="#">Зеркало</a>
+                    </li>
+                    <li>
+                        <a href="#">Прикроватные полочки</a>
+                    </li>
+                    <li>
+                        <a href="#">Индивидуальные лампы для чтения</a>
+                    </li>
+                    <li>
+                        <a href="#">Складной стол</a>
+                    </li>
+                    <li>
+                        <a href="#">Настольная лампа</a>
+                    </li>
+                    <li>
+                        <a href="#">Мягкий стул</a>
+                    </li>
+                    <li>
+                        <a href="#">Табурет</a>
+                    </li>
+                    <li>
+                        <a href="#">Корзина для мусора</a>
+                    </li>
+                    <li>
+                        <a href="#">Комплект полотенец</a>
+                    </li>
+                    <li>
+                        <a href="#">Гипоаллергенное постельное белье</a>
+                    </li>
+                    <li>
+                        <a href="#">Светонепроницаемые шторы</a>
+                    </li>
+                </ul>
+                
+            </div>
+        </div>
+
+        <!-- JQ -->
+        <script src="assets/js/jquery-3.7.1.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+
+        <!-- Swiper -->
+        <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+        <!-- Yandex Map API -->
+        <script src="https://api-maps.yandex.ru/2.1/?apikey=f136fe97-d1fb-406e-9564-0e4a49b8979b&lang=ru_RU"
+        type="text/javascript">
+        </script>
+
+        <!-- AOS -->
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+        <script>
+            AOS.init();
+        </script>
+
+        <!-- JS -->
+        <script src="assets/js/main.js"></script>
+        
+    </body>
+</html>

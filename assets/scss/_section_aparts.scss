@@ -1,0 +1,220 @@
+.aparts {
+    padding-top: 100px; 
+    padding-bottom: 100px;
+
+    @media #{$mobile}{
+        padding: 0;
+    }
+
+
+    &__item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-radius: 30px;
+        background: #52515C;
+        padding: 36px 36px 36px 40px;
+        margin-bottom: 30px; 
+        position: relative;
+
+        @media #{$tap}{
+            width: 688px;
+            gap: 0 20px;
+        }
+
+        @media #{$mobile}{
+            max-width: 335px;
+            flex-direction: column;
+            margin-left: 15px;
+        }
+
+        &:last-of-type {
+            margin-bottom: 0; 
+        }
+
+        &__left {
+            flex-shrink: 0;
+            width: 300px; 
+
+            &--name {
+                font-size: 25px;
+                font-style: normal;
+                font-weight: 700;
+                line-height: 140%;
+                text-transform: uppercase;
+                margin-bottom: 36px;
+
+
+                @media #{$mobile}{
+                    font-size: 18px;
+                    padding-top: 10px;
+                }
+
+                a {
+                    text-decoration: none;
+                    color: #FDFDFD;
+
+                    @media #{$tap}{
+                        font-size: 20px;
+                    }
+                }
+            }
+
+            &--text {
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: normal;
+                color: #FDFDFD;
+                margin-bottom: 36px;
+            }
+
+            &--guests { 
+                display: flex;
+                align-items: center;
+                gap: 0 15px;
+
+                span {
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: normal;
+                    color: #FDFDFD;
+                }
+            }
+        }
+
+        &__right {
+            flex-grow: 1; 
+            position: relative; 
+            max-width: 700px; 
+            height: 400px; 
+            overflow: hidden; 
+            border-radius: 20px; 
+
+            .swiper {
+                width: 100%;
+                height: 100%;
+                border-radius: 20px; 
+
+                @media #{$mobile}{
+                    width: 315px;
+                    padding-top: 25px;
+                }
+
+                .swiper-slide {
+                    img {
+                        width: 836px;
+                        height: 414px;
+                        object-fit: cover; 
+                        display: block; 
+                        border-radius: 20px; 
+
+                        @media #{$tap}{
+                            width: 310px;
+                        }
+                    }
+                }
+
+                .swiper-pagination {
+                    position: absolute;
+                    bottom: 0; 
+                    left: 24px;
+                    right: 24px;
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center; 
+                    z-index: 10;
+                    display: flex;
+                    gap: 0 15px; 
+                    width: 90%;
+
+                    .swiper-pagination-bullet{
+                        background-color: transparent;
+                        width: calc((100% / var(--swiper-pagination-bullets-dynamic-span, 1)) - 10px); // Dinamik kenglik
+                        height: 4px; 
+                        border-radius: 10px;
+                        opacity: 1;
+                        position: relative;
+                        margin: 0 !important;
+                        display: flex;
+                        gap: 0 25px; 
+                        font-size: 12px;
+
+                        &::after {
+                            content: '';
+                            display: block;
+                            height: 400px;
+                            width: 100%;
+                            position: absolute;
+                            left: 0;
+                            bottom: 0; 
+                            background-color: transparent; 
+                            border-radius: 10px;
+                            
+                        }
+
+                        &::before{
+                            content: '';
+                            display: block;
+                            height: 4px;
+                            width: 100%;
+                            background-color: #fff;
+                            position: absolute;
+                            bottom: 30px;
+                            left: 0;
+                        }
+
+                        &.swiper-pagination-bullet-active{
+                            &::before {
+                                background-color: #B8B5E1; 
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .swiper-button-next:after{
+            font-size: 14px;
+            font-weight: 600;
+            background-color: #fff;
+            border-radius: 50%;
+            padding: 12px 15px;
+            display: flex;
+            align-items: center;
+            color: #16161A;
+            position: absolute;
+            right: 770px;
+            z-index: 10;
+            bottom: -178px;
+
+            @media #{$tap}{
+                right: 340px;
+            }
+
+            @media #{$mobile}{
+                display: none;
+            }
+        }
+    }
+
+    &__btn{
+        display: block;
+        width: fit-content;
+        margin: 72px auto 0; 
+        padding: 15px 30px;
+        border: 1px solid #000; 
+        text-decoration: none;
+        color: #000;
+        font-size: 18px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+        border-radius: 30px;
+
+        &:hover {
+            background-color: #000;
+            color: #fff;
+        }
+    }
+}

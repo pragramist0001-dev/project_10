@@ -1,0 +1,115 @@
+.header{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    z-index: 20;
+
+    .calendar-icon{
+        display: none;
+
+        @media (max-width: 480px){
+            display: block; 
+            padding-left: 10px;
+        }
+    }
+
+
+    @media #{$tap}{
+            
+        .container{
+            max-width: 100%;
+        }
+    }
+
+    .row{
+        background-color: #fdfdfd;
+        box-shadow: 0px 211px 59px 0px rgba(217, 217, 217, 0.00), 0px 135px 54px 0px rgba(217, 217, 217, 0.01), 0px 76px 46px 0px rgba(217, 217, 217, 0.05), 0px 34px 34px 0px rgba(217, 217, 217, 0.09), 0px 8px 19px 0px rgba(217, 217, 217, 0.10);
+        padding: 12px 48px;
+        border-radius: 0px 0px 20px 20px;
+        backdrop-filter: blur(5px);
+
+        @media #{$tap}{
+            padding: 12px 30px 12px 40px;
+        }
+
+        @media #{$mobile}{
+            width: 100%;
+        }
+    }
+
+    &__navigation{
+        display: flex;
+        align-items: center;
+        gap: 0 36px;
+
+        &--menu_toggle{
+            display: flex;
+            flex-direction: column;
+            gap: 4px 0;
+
+            span{
+                display: block;
+                height: 2px;
+                background-color: #16161A;
+                width: 20px;
+            }
+        }
+
+        &--nav{
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0 24px;
+
+            a{
+                text-decoration: none;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 300;
+                line-height: 135%;
+                color: #16161A;
+            }
+
+            @media #{$tap}{
+                display: none;
+            }
+        }
+    }
+
+    &__action{
+        display: flex;
+        align-items: center;
+        gap: 0 32px;
+
+        @media #{$mobile}{
+            gap: 0;
+        }
+
+        &--contacts{
+            display: flex;
+            align-items: center;
+            gap: 0 16px;
+
+            @media #{$mobile}{
+                display: none;
+            }
+
+            a{
+                text-decoration: none;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 135%;
+                color: #16161A;
+
+                @media #{$tap}{
+                    &:nth-child(n+2){
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}

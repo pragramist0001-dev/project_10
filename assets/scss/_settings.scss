@@ -1,0 +1,702 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+     font-family: "Overpass", sans-serif;
+     font-size: 16px;
+     color: #16161A;
+}
+
+.wrapper{
+  overflow: hidden;
+}
+
+section{
+  margin-bottom: 120px;
+}
+
+.section_title{
+  border-bottom: 1px solid #16161A;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-transform: uppercase;
+  padding-bottom: 25px;
+  margin-bottom: 40px;
+
+  @media #{$mobile}{
+    margin-top: 40px;
+    font-size: 24px;
+  }
+
+  &.no_border{
+    border: 0;
+    padding: 0;
+    margin-bottom: 88px;
+
+  }
+}
+
+.section_discription{
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 135%;
+  color: #16161A;
+  margin-bottom: 85px;
+
+  @media #{$mobile}{
+    font-size: 16px;
+  }
+
+  span{
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    text-decoration: underline;
+  }
+}
+
+.container{
+    max-width: 1520px;
+    margin: 0 auto;
+
+    @media #{$desctop}{
+      max-width: 1220px;
+    }
+
+    @media #{$tap}{
+      max-width: 688px;
+    }
+
+    @media #{$mobile}{
+      max-width: 375px;
+    }
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+
+    @media #{$tap}{
+      gap: 20px 0;
+    }
+}
+
+.button{
+    line-height: 135%;
+    padding: 7px 16px;
+    border-radius: 20px;
+    color: #16161A;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    font-style: normal; 
+    font-weight: 400;
+
+    &__purple{
+        background-color: #B8B5E1;
+        transition: .3s all ease;
+
+        &:hover{
+          background-color: #D2D0F0;
+        }
+
+        @media #{$tap}{
+            display: none;
+        }
+    }
+    &__white{
+      background-color: #fdfdfd;
+      border: 1px solid #16161A;
+      border-radius: 30px;
+      padding: 14px 32px;
+      transition: .3s all ease;
+
+      &:hover{
+        background-color: #16161A;
+        color: #fdfdfd;
+      }
+    }
+
+
+    &[disabled]{
+      opacity: .6;
+
+      &:hover{
+        background-color: #B8B5E1;
+      }
+    }
+}
+
+.nice-select{
+    border: none;
+    text-transform: uppercase;
+
+    .list{
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+}
+
+body{
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.booking-panel{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  padding: 20px 30px;
+  border-radius: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  width: fit-content;
+  margin: 50px auto; 
+  position: relative;
+  z-index: 2;
+  position: absolute;
+  bottom: 155px;
+  left: 20px;
+  right: 0;
+  margin: 0 auto;
+
+  @media #{$desctop}{
+     left: 50px;
+     bottom: -95px;
+     right: 0;
+     margin: 0 auto;
+  }
+
+  @media #{$tap}{
+     left: 0px;
+     bottom: -220px;
+     flex-direction: column;
+  }  
+
+  @media #{$mobile}{
+    max-width: 335px;
+    left: 0px;
+    bottom: -220px;
+    margin: 0 auto;
+  }
+
+  &_apartments{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    padding: 20px 30px;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    width: fit-content;
+    margin: 50px auto; 
+    position: relative;
+    z-index: 2;
+    position: absolute;
+    bottom: 155px;
+    left: 20px;
+    right: 0;
+    margin: 0 auto;
+
+    @media #{$desctop}{
+      left: 50px;
+      bottom: -95px;
+      right: 0;
+      margin: 0 auto;
+    }
+
+    @media #{$tap}{
+      left: 0px;
+      bottom: -220px;
+      flex-direction: column;
+    }  
+
+    @media #{$mobile}{
+      max-width: 335px;
+      left: 0px;
+      bottom: -150px !important;
+      margin: 0 auto;
+    }
+  }
+}
+
+.book_field_top{
+  display: flex;
+
+  @media #{$mobile}{
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .booking-field label{
+    margin-bottom: 5px;
+    color: #666;
+
+    @media #{$tap}{
+      padding-right: 490px;
+    }
+
+    @media #{$mobile}{
+      padding-right: 0;
+    }
+  }
+}
+
+.book_field_med{
+  display: flex;
+
+  @media #{$mobile}{
+    flex-direction: column;
+  }
+
+  @media #{$tap}{
+    display: flex;
+    gap: 0 180px;
+    margin-right: 75px;
+
+    @media #{$mobile}{
+      flex-direction: column;
+    }
+  }
+}
+
+.book_filed_bottom{
+  display: flex;
+
+  @media #{$mobile}{
+    flex-direction: column;
+  }
+
+  @media #{$tap}{
+    display: flex;
+    gap: 0 120px;
+    margin-right: 60px;
+
+    @media #{$mobile}{
+      flex-direction: column;
+    }
+  }
+}
+
+.booking-field{
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  padding-right: 25px;
+}
+
+.booking-field label{
+  margin-bottom: 5px;
+  color: #666;
+}
+
+.booking-field select,
+.booking-field input[type="text"],
+.booking-field input[type="date"]{
+  padding-top: 8px;
+  padding-right: 20px;
+  border-radius: 10px;
+  min-width: 150px;
+  border: none;
+
+  @media #{$mobile}{
+    margin-bottom: 20px;
+  }
+
+}
+
+.booking-btn{
+  background-color: #000;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+
+  @media #{$tap}{
+    width: 100%;
+    margin-top: 25px;
+  }
+}
+
+.booking-btn:hover{
+  background-color: #333;
+}
+
+.nice-select:after{
+  border: none;
+}
+
+.booking-field select, .booking-field input[type=text], .booking-field input[type=date]{
+  border: none;
+  border-radius: 0;
+  outline: none;
+}
+
+.alert{
+  padding: 20px;
+  display: flex;
+  font-size: 18px;
+  margin-bottom: 30px;
+  width: 90%;
+  border-radius: 30px;
+  justify-content: center;
+}
+
+.alert.alert-success{
+  color: #fff;
+  background-color: green; 
+}
+
+.hidden{
+  display: none;
+}
+
+.nice-select{
+  @media #{$mobile}{
+    padding-left: 8px;
+    padding-right: 16px;
+  }
+}
+
+.nice-select .option{
+  @media #{$mobile}{
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+
+
+.custom-breadcrumb {
+  display: flex;
+  justify-content: start; 
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding-top: 120px;
+  margin-bottom: 60px;
+}
+
+.custom-breadcrumb li {
+  color: #16161A;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.custom-breadcrumb li:not(:last-child)::after {
+  content: ">";
+  margin: 0 8px;
+  color: #16161A;
+}
+
+.custom-breadcrumb li a {
+  text-decoration: none;
+  color: #16161A;
+  transition: color 0.2s;
+}
+
+.custom-breadcrumb li a:hover {
+  color: #16161A;
+}
+
+.custom-breadcrumb .active {
+  color: #16161A;
+  pointer-events: none;
+}
+
+// Sidebar
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -1000%;
+  max-width: 100%;
+  height: 100vh;
+  background: #fdfdfd;
+  color: #16161A;
+  transition: left 0.3s ease;
+  z-index: 1200;
+  overflow-y: auto;
+  padding: 78px 385px 195px 110px;
+  border-radius: 0 30px 30px 0;
+
+  @media #{$mobile}{
+    top: 5px;
+    padding-left: 130px;
+  }
+
+  &.active {
+    left: -195px;
+  }
+
+  &__close {
+    position: absolute;
+    top: 25px;
+    right: 40px;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #16161A;
+    cursor: pointer;
+    transition: color 0.2s ease;
+
+    @media #{$mobile}{
+      top: 30px;
+      right: 30px;
+    }
+
+    &:hover {
+      color: #9f7aea;
+    }
+  }
+
+  &__nav {
+    list-style: none;
+    padding: 50px 0 20px 0;
+    margin: 0;
+
+    @media #{$mobile}{
+      padding-left: 120px;
+    }
+
+    li {
+      margin-bottom: 1rem;
+
+      a {
+        color: #16161A;
+        text-decoration: none;
+        font-size: 18px;
+        transition: .3s all ease;
+        padding-bottom: 5px;
+
+        &:hover {
+          color: #9f7aea;
+          border-bottom: 1px solid #16161A;
+        }
+      }
+    }
+  }
+
+  &__socials {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    a {
+      width: 30px;
+      height: 30px;
+  
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain; 
+      }
+    }
+  }
+}
+
+.overlay{
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: none;
+  width: 100%;
+  height: 100%;
+  backdrop-filter: blur(2px);
+  background-color: rgba(0, 0, 0, 0.5); 
+  z-index: 10;
+
+  &.active {
+    display: block;
+  }
+}
+
+
+//  Modal
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+
+  &.active {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background-color: #fdfdfd;
+  padding: 65px  221px 52px 64px;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 802px;
+  z-index: 1000;
+  opacity: 0;
+  visibility: hidden;
+  transition: 0.3s ease;
+
+  .modal_blog{
+    display: flex;
+    align-items: center;
+    gap: 0 16px;
+    margin-bottom: 26px;
+
+    .modal_name{
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      color: #000;
+      text-decoration: none;
+    } 
+  }
+
+  
+
+  &.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translate(-50%, -50%) scale(1);
+  }
+
+  &__content {
+    position: relative;
+
+    h3 {
+      margin-bottom: 50px;
+    }
+
+    ul {
+      list-style: none;
+      padding-left: 60px;
+
+      li {
+        margin-bottom: 16px;
+
+        a{
+          text-decoration: none;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 300;
+          line-height: 135%;
+          color: #000;
+          transition: .3s all ease;
+
+          &:hover{
+            color: #9f7aea;
+          }
+        }
+      }
+    }
+  }
+
+  &__close {
+    position: absolute;
+    top: -50px;
+    right: -195px;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #000;
+  }
+}
+
+// Экскурсии
+.hero_excursions{
+  background-image: url(../images/hero_page_2_bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  border-radius: 0 0 30px 30px;
+
+  @media #{$mobile}{
+    margin-bottom: 100px;
+  }
+  
+  
+}
+
+.hero__about_excursions{
+    padding: 60px 68px;
+    border-radius: 30px;
+    background: rgba(0, 0, 0, 0.44);
+    backdrop-filter: blur(5px);
+    width: 589px;
+
+    &.apartments{
+      width: 692px;
+
+      @media #{$mobile}{
+        width: 370px;
+      }
+    }
+
+    @media #{$mobile}{
+      width: 335px;
+    }
+
+    &--title{
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+    color: #fff;
+    margin-bottom: 12px;
+
+    @media #{$mobile}{
+      font-size: 30px;
+      margin-bottom: 16px;
+    }
+  }
+
+  &--text{
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 135%;
+    color: #fff;
+  }
+}
+
+// Apartments
+.hero_apartments{
+  background-image: url(../images/apartments_bg.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  
+}
+
+.photo_title{
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 32px;
+}

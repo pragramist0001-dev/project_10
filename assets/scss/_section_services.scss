@@ -1,0 +1,58 @@
+.services{
+    .services__item{
+        display: flex;
+        align-self: stretch;
+        justify-content: space-between;
+        margin-bottom: 55px;
+
+        @media #{$tap}{
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        @media #{$mobile}{
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+
+        &_blog{
+            &-imge{
+                margin-bottom: 28px;
+            }
+
+            &-name{
+                margin-bottom: 20px;
+                a{
+                    color: #000;
+                    text-decoration: none;
+                    font-size: 24px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 135%; 
+                    letter-spacing: 0.48px;
+                }
+            }
+
+            &-text{
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 300;
+                color: #000;
+                line-height: 135%;
+                margin-bottom: 20px;
+                width: 400px;
+            }
+
+            &-next{
+                a{
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 135%; 
+                    color: #52515C;
+                    text-decoration: none;
+                }
+            }
+        }
+    }
+}

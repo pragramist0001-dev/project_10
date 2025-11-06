@@ -1,0 +1,43 @@
+.ricvizit{
+    .ricvizit_title{
+        font-size: 25px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        text-transform: uppercase;
+        color: #16161A;
+        margin-bottom: 32px;
+    }
+
+    ul{
+        list-style: none;
+
+        li{
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 300;
+            line-height: 135%;
+            margin-bottom: 20px;
+        }
+    }
+
+    .work{
+        margin-top: 100px;
+
+        &_name{
+            font-size: 25px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%; 
+            text-transform: uppercase;
+            margin-bottom: 32px;
+        }
+
+        &_networking{
+            text-decoration: none;
+            display: flex;
+            gap: 0 15px;
+            align-items: center;
+        }
+    }
+}

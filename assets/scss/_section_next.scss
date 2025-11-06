@@ -1,0 +1,111 @@
+.next{
+    position: relative;
+    margin-bottom: 188px;
+
+    .swiper{
+        width: 100%;
+        margin: 0 auto;
+    }
+
+        .swiper-wrapper{
+            display: flex;
+            align-self: stretch;
+            height: 645px;
+            margin-bottom: 72px;
+
+            @media #{$tap}{
+                height: 725px;
+            }
+
+            .swiper-slide{
+            background: #fdfdfd;
+            border-radius: 30px;
+            padding: 32px 30px 225px 35px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            border: 1px solid #949494;
+            width: 315px;
+            cursor: pointer;
+
+            .next_icon{
+                margin-bottom: 25px;
+            }
+
+            .next_name{
+                font-size: 25px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 140%; 
+                text-transform: uppercase;
+                color: #16161A;
+                margin-bottom: 36px;
+            }
+
+            .next_list{
+                list-style: none;
+
+                a{
+                    text-decoration: none;
+                    font-size: 16px;
+                    font-style: normal;
+                    font-weight: 300;
+                    line-height: 135%; 
+                    color: #16161A;
+                    margin-bottom: 36px;
+                    display: flex;
+                }
+            }
+
+        }
+        
+    }
+
+    .next-navigation{
+        position: absolute;
+        right: 190px;
+        bottom: -72px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        z-index: 10;
+        left: 1580px;
+        margin: 0 auto;
+
+        @media #{$desctop}{
+            left: 1270px;
+        }
+
+        @media #{$mobile}{
+            left: 180px;
+        }
+
+
+        .next-button-prev,
+        .next-button-next{
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            background-color: #F2F2F2;
+            padding: 20px 27px;
+            font-weight: 700;
+            font-size: 18px;
+            transition: .3s all ease;
+
+            img{
+                max-width: 55px;
+                max-height: 55px;
+            }
+
+            &:hover{
+                background-color: #B8B5E1;
+            }
+        }
+    }
+}   

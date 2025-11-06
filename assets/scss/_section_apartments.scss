@@ -1,0 +1,257 @@
+.apartments{
+    position: relative;
+    margin-bottom: 188px;
+
+    .swiper-wrapper{
+        justify-content: space-between;
+    }
+
+    &__room__item{
+        width: calc(110% - 36px);
+        margin-bottom: 55px;
+
+        @media #{$desctop}{
+            max-width: 590px;
+            width: 130%;
+        }
+
+        @media #{$mobile}{
+            max-width: 325px;
+            margin-left: 25px;
+        }
+
+        &-surface{
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 135%;
+            color: #16161A;
+            position: absolute;
+            padding: 6px 10px;
+            display: inline-block;
+            right: 18px;
+            top: 28px;
+            border-radius: 10px;
+            background: #FDFDFD;
+            z-index: 2;
+
+            @media #{$mobile}{
+                margin-right: 25px;
+                right: 10px;
+            }
+        }
+
+        &-imge{
+            margin-bottom: 36px;
+
+            img{
+                width: 100%;
+                border-radius: 20px;
+                height: 420px;
+            }
+
+            .gallery-pagination{
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                padding: 0 24px;
+                z-index: 3;
+                display: flex;
+                justify-content: space-between;
+                height: 100%;
+
+                @media #{$mobile}{
+                    justify-content: left;
+                }
+
+                .swiper-pagination-bullet{
+                    background-color: transparent;
+                    width: calc(20% - 10px);
+                    height: 4px;
+                    border-radius: 10px;
+                    opacity: 1;
+                    height: 100%;
+                    position: relative;
+
+                    &::after{
+                        content: '';
+                        display: block;
+                        height: 4px;
+                        width: 100%;
+                        position: absolute;
+                        left: 0;
+                        bottom: 30px;
+                        background-color: #fff;
+
+                        @media #{$mobile}{
+                            margin-left: 35px;
+                            left: -25px;
+                        }
+                    }
+
+                    &.swiper-pagination-bullet-active{
+                        &::after{
+                            background-color: #B8B5E1;
+                        }
+                    }
+
+                    
+                }
+            }
+        }
+
+        &-title{
+            font-size: 25px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%; 
+            color: #16161A;
+            text-transform: uppercase;
+            text-decoration: none;
+            margin-bottom: 15px;
+            display: block;
+            
+            @media #{$tap}{
+                font-size: 18px;
+            }
+        }
+
+        &-guests{
+            display: flex;
+            align-items: center;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            color: #16161A;
+            gap: 0 12px;
+            margin-bottom: 35px;
+
+            @media #{$tap}{
+                font-size: 16px;
+            }
+        }
+
+        &--bottom{
+            display: flex;
+            gap: 0 95px;
+            align-items: center;
+
+            @media #{$mobile}{
+                flex-direction: column;
+                align-items:start;
+            }
+
+            &-info{
+                flex-direction: column;
+                display: flex;
+                gap: 5px 0;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 300;
+                line-height: 135%;
+                color: #16161A;
+
+
+                span{
+                    font-size: 25px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: 140%;
+                    text-transform: uppercase;
+                    color: #16161A;
+                }
+            }
+
+            &-next{
+                display: flex;
+                gap: 0 25px;
+
+                @media #{$desctop}{
+                    flex-direction: column;
+                    gap: 15px 0;
+                }
+
+                .button_white{
+                    border-radius: 30px;
+                    background: #D2D0F0;
+                    padding: 14px 32px;
+                    text-align: center;
+                    border: none;
+                    cursor: pointer;
+                    color: #16161A;
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: normal;
+
+
+                    @media #{$mobile}{
+                        display: none;
+                    }
+                }
+
+                .button_dark{
+                    border-radius: 30px;
+                    background: #16161A;
+                    padding: 14px 32px;
+                    border: none;
+                    cursor: pointer;
+                    color: #fdfdfd;
+                    font-size: 20px;
+                    font-style: normal;
+                    font-weight: 400;
+                    line-height: normal;
+
+                    @media #{$mobile}{
+                        margin-left: 155px;
+                    }
+                }
+            }
+        }
+    }
+
+    .rooms-navigation {
+        position: absolute;
+        right: 190px;
+        bottom: 1px;
+        display: flex;
+        gap: 16px;
+        z-index: 10;
+
+        @media #{$desctop}{
+            right: 140px;
+        }
+        
+        @media #{$tap}{
+            display: none;
+        }
+
+
+        .rooms-button-prev,
+        .rooms-button-next{
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            background-color: #F2F2F2;
+            padding: 20px 27px;
+            font-weight: 700;
+            font-size: 18px;
+            transition: .3s all ease;
+
+            img{
+                max-width: 55px;
+                max-height: 55px;
+            }
+
+            &:hover{
+                background-color: #B8B5E1;
+            }
+        }
+        
+    }
+
+}

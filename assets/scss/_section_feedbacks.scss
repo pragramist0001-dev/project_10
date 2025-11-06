@@ -1,0 +1,109 @@
+.feedbacks {
+  padding: 60px 20px;
+  background: url(../images/feedbacks_bg.png) no-repeat center/cover;
+  background-size: 100% 100%;
+
+  .big_card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px 35px;
+    margin: 0 auto;
+
+    .card {
+      background: #fdfdfd;
+      border-radius: 16px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      mix-blend-mode: normal;
+      width: 420px;
+      height: auto;
+      box-shadow: 0px -161px 45px 0px rgba(201, 201, 201, 0.00), 0px -103px 41px 0px rgba(201, 201, 201, 0.01), 0px -58px 35px 0px rgba(201, 201, 201, 0.05), 0px -26px 26px 0px rgba(201, 201, 201, 0.09), 0px -6px 14px 0px rgba(201, 201, 201, 0.10);
+
+      .stars {
+        font-size: 20px;
+        color: #ccc;
+
+        .star {
+          cursor: pointer;
+          transition: color 0.3s ease;
+          margin-right: 5px;
+
+          &.active {
+            color: #ffc107 !important;
+          }
+        }
+      }
+
+      .text {
+        font-size: 14px;
+        color: #333;
+        margin: 20px 0;
+      }
+
+      .author {
+        display: flex;
+        font-size: 13px;
+        color: #777;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-end;
+        gap: 5px 0;
+
+        span {
+          color: #16161A;
+          font-weight: 300;
+        }
+
+        a {
+          color: #888;
+          text-decoration: none;
+        }
+      }
+    }
+  }
+
+  @media (max-width: 1024px) and (min-width: 601px) {
+    .big_card {
+      justify-content: center;
+      margin-top: 15px;
+      flex-wrap: wrap;
+
+      .card {
+        width: calc(50% - 18px);
+      }
+    }
+  }
+
+  @media #{$mobile} {
+    overflow: hidden;
+    padding-left: 35px;
+
+    .container {
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 20px;
+      padding-bottom: 20px;
+    }
+
+    .big_card {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      gap: 40px;
+      width: max-content;
+
+      .card {
+        min-width: 290px;
+        max-width: 335px;
+        flex-shrink: 0;
+        scroll-snap-align: start;
+      }
+    }
+  }
+}

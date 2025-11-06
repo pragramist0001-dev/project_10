@@ -1,0 +1,181 @@
+.northern_capital {
+  padding: 60px 0;
+  font-family: Arial, sans-serif;
+
+  &__blog {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+
+    @media #{$mobile}{
+      flex-direction: column;
+    }
+  }
+
+  &__left {
+    width: 50%;
+
+    img{
+      height: 2px;
+      background-color: #000;
+      width: 525px;
+      margin-bottom: 25px;
+
+      @media #{$mobile}{
+        width: 335px;
+      }
+    }
+
+    @media #{$mobile}{
+      width: 100%;
+    }
+
+    & > .northern_capital__title {
+        font-size: 36px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%; 
+        color: #16161A;
+        text-transform: uppercase;
+        margin-bottom: 26px;
+        cursor: pointer;
+    }
+
+    & > .northern_capital__text{
+        margin-bottom: 32px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 300;
+        line-height: 135%;
+    }
+    & > .northern_capital__desc {
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 135%; 
+        letter-spacing: 0.48px;
+        color: #16161A;
+        margin-bottom: 33px;
+    }
+
+    & > .northern_capital__list {
+      list-style: none;
+      margin-bottom: 33px;
+
+      li {
+        margin-bottom: 10px;
+        font-size: 14px;
+        display: flex;
+        gap: 0 24px;
+        align-items: center;
+        margin-bottom: 20px;
+
+        span {
+            text-align: center;
+            font-size: 16px;
+            font-style: normal;
+            color: #16161A;
+            background: #D2D0F0;
+            border-radius: 50%;
+            width: 32px;
+            height: 32px;
+            padding: 7px 8px 7px 7px;
+            font-weight: 300;
+            line-height: 135%;
+        }
+      }
+    }
+
+    & > .northern_capital__rating {
+      display: flex;
+      gap: 0 70px;
+
+      @media #{$mobile}{
+        flex-direction: column;
+      }
+
+      .northern_capital__stars {
+        display: flex;
+        gap: 0 24px;
+        .star {
+          font-size: 22px;
+          color: #ccc;
+          cursor: pointer;
+          transition: color 0.3s ease;
+
+          &.active {
+            color: gold;
+          }
+        }
+      }
+
+      .northern_capital__rating-text {
+        display: flex;
+        align-items: center;
+        gap: 0 35px;
+        margin-bottom: 30px;
+
+        span {
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 135%; 
+            letter-spacing: 0.48px;
+            color: #16161A;
+        }
+      }
+    }
+
+    & > .northern_capital_anons{
+        display: flex;
+        gap: 0 156px;
+        align-items: center;
+
+        span{
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 135%;
+            color: #B8B5E1;
+        }
+
+        b{
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 135%; 
+            letter-spacing: 0.48px;
+            color: #949494;
+        }
+    }
+  }
+
+  &__right {
+    width: 45%;
+
+    @media #{$mobile}{
+      max-width: 345px;
+      width: 100%;
+    }
+
+    .northern_swiper_1 {
+      .swiper-wrapper {
+        display: flex;
+      }
+
+      .swiper-slide {
+        min-width: 100%;
+        transition: transform 0.5s ease;
+
+        img {
+          width: 100%;
+          border-radius: 20px;
+          display: block;
+          height: 610px;
+          cursor: pointer;
+        }
+      }
+    }
+  
+  }
+}

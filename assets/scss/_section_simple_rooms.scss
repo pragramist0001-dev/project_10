@@ -1,0 +1,169 @@
+.photo__swiper{
+    position: relative;
+    margin-bottom: 188px;
+
+    &__room__item{
+        
+
+        @media #{$mobile}{
+            max-width: 335px;
+            margin-left: 25px;
+        }
+
+        &-surface{
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 135%;
+            color: #16161A;
+            position: absolute;
+            padding: 6px 10px;
+            display: inline-block;
+            right: 28px;
+            top: 28px;
+            border-radius: 10px;
+            background: #FDFDFD;
+            z-index: 2;
+
+            @media #{$mobile}{
+                margin-right: 25px;
+            }
+        }
+
+        &-imge{
+            margin-bottom: 36px;
+
+            img{
+                width: 100%;
+                border-radius: 20px;
+            }
+
+            .gallery-pagination{
+                position: absolute;
+                left: 0;
+                bottom: 0;
+                padding: 0 24px;
+                z-index: 3;
+                display: flex;
+                justify-content: space-between;
+                height: 100%;
+
+                @media #{$mobile}{
+                    justify-content: left;
+                }
+
+                .swiper-pagination-bullet{
+                    background-color: transparent;
+                    width: calc(20% - 10px);
+                    height: 4px;
+                    border-radius: 10px;
+                    opacity: 1;
+                    height: 100%;
+                    position: relative;
+
+                    &::after{
+                        content: '';
+                        display: block;
+                        height: 4px;
+                        width: 100%;
+                        position: absolute;
+                        left: 0;
+                        bottom: 30px;
+                        background-color: #fff;
+
+                        @media #{$mobile}{
+                            margin-left: 35px;
+                        }
+                    }
+
+                    &.swiper-pagination-bullet-active{
+                        &::after{
+                            background-color: #B8B5E1;
+                        }
+                    }
+                }
+            }
+        }
+
+        &-title{
+            font-size: 25px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%; 
+            color: #16161A;
+            text-transform: uppercase;
+            text-decoration: none;
+            margin-bottom: 15px;
+            display: block;
+            
+            @media #{$tap}{
+                font-size: 18px;
+            }
+        }
+
+        &-guests{
+            display: flex;
+            align-items: center;
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            color: #16161A;
+            gap: 0 12px;
+
+            @media #{$tap}{
+                font-size: 16px;
+            }
+        }
+    }
+
+    .rooms-navigation {
+        position: absolute;
+        right: 190px;
+        bottom: 1px;
+        display: flex;
+        gap: 16px;
+        z-index: 10;
+
+        @media #{$desctop}{
+            right: 140px;
+        }
+        
+        @media #{$tap}{
+            display: none;
+        }
+
+
+        .rooms-button-prev,
+        .rooms-button-next{
+            border-radius: 50%;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            background-color: #F2F2F2;
+            padding: 20px 27px;
+            font-weight: 700;
+            font-size: 18px;
+            transition: .3s all ease;
+
+            img{
+                max-width: 55px;
+                max-height: 55px;
+            }
+
+            &:hover{
+                background-color: #B8B5E1;
+            }
+        }
+        
+    }
+
+    .more__rooms{
+        justify-content: center;
+        display: flex;
+        margin-top: 90px;
+    }
+
+}

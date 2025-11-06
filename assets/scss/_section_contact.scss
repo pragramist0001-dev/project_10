@@ -1,0 +1,73 @@
+.contact{
+    .contact_blog{
+        display: flex;
+        gap: 0 36px;
+        margin-bottom: 100px;
+
+        @media #{$mobile}{
+            flex-wrap: wrap;
+        }
+
+
+        &__list{
+            list-style: none;
+            padding-right: 125px;
+
+            a{
+                display: block;
+                margin-bottom: 36px;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 300;
+                line-height: 135%;
+                color: #16161A;
+                text-decoration: none;
+            }
+
+            &-name{
+                font-size: 25px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 140%;
+                text-transform: uppercase;
+                color: #16161A;
+                margin-bottom: 40px;
+            }
+            
+            &-title{
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: normal;
+                color: #16161A;
+                display: flex;
+                margin-bottom: 20px;
+            }
+        }
+    }
+
+    .contact_anonis{
+        ul{
+            list-style: none;
+        }
+        &-name{
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            color: #16161A;
+            margin-bottom: 16px;
+        }
+
+        li{
+            a{
+                text-decoration: none;
+                font-size: 16px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 135%;
+                color: #16161A;
+            }
+        }
+    }
+}
